@@ -3,8 +3,9 @@
 准备工作：确保使用最新版 Chrome，设置浏览器语言为英文（English），并使用美国网络环境。
 步骤：
     - 开启 Flags：在地址栏输入 chrome://flags，将以下项目设置为 Enabled：
-        #glic (或搜索相关 Gemini/Side Panel flags)
+        #glic (搜 Glic)
         #glic-side-panel
+
     重启浏览器：点击底部的 "Relaunch" 按钮。
 
     - 设置浏览器语言为英文
